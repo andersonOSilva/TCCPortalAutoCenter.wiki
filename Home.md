@@ -1,0 +1,2 @@
+Welcome to the TCCPortalAutoCenter wiki!
+Este projeto foi realizado em grupo, como teste de conclusão de curso, a ideia era fazer uma especie de Marketplace automotivo reunindo serviços e produtos destinados ao mundo automotivo.Possui uma versão web, uma mobile e uma desktop aonde na web seria disponibilizado um site gerenciável através de Cms o qual serviria também para gerenciamento das assinaturas da empresa que utilizassem a plataforma.
